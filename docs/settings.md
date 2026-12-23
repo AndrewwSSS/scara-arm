@@ -40,7 +40,7 @@ copies the defaults, and `source()` says why:
 ## Rules for the struct
 
 - **Bump the version whenever the struct changes**, so an old save is ignored
-  instead of being read into the wrong fields. In `main.cpp` this is
+  instead of being read into the wrong fields. In `src/Settings.h` this is
   `SETTINGS_VERSION`.
 - **Keep it plain data:** numbers, bools and fixed arrays. It is stored as raw
   bytes, so no pointers and no `String`.

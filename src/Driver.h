@@ -8,7 +8,7 @@ enum class Driver : uint8_t {
     TB6600    // and DM542, opto-isolated: 5 us pulses
 };
 
-// Minimum STEP high time from the datasheet; main.cpp static_asserts it
+// Minimum STEP high time from the datasheet; Axes.cpp static_asserts it
 // against MotorControl's constants.
 constexpr uint8_t pulseUs(Driver driver) {
     return (driver == Driver::TB6600) ? 5 : 2;

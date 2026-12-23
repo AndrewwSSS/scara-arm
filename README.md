@@ -77,7 +77,12 @@ The firmware is a thin layer over two libraries written for this arm:
 
 | Path | Contents |
 | --- | --- |
-| [`src/main.cpp`](src/main.cpp) | the sketch: axes, settings and console commands |
+| [`src/main.cpp`](src/main.cpp) | the sketch: `setup()` and `loop()` |
+| [`src/Axes.cpp`](src/Axes.cpp) | the axis table, the stepper and gripper fleets, axis selection |
+| [`src/Commands.cpp`](src/Commands.cpp) | the console commands |
+| [`src/Settings.cpp`](src/Settings.cpp) | the saved settings and how they are applied |
+| [`src/Report.cpp`](src/Report.cpp) | status and help output |
+| [`src/Config.h`](src/Config.h) | built-in defaults: steps per revolution, speed, ramp |
 | [`src/Board.h`](src/Board.h) | pin map, driver and step engine per board |
 | [`src/SettingsStore.h`](src/SettingsStore.h) | EEPROM storage with version and CRC checks |
 | [`tools/`](tools) | browser console, terminal monitor, default button set |

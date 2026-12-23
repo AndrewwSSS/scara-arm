@@ -4,6 +4,8 @@
 console, with configurable command buttons. It talks to the board over
 [Web Serial](https://developer.mozilla.org/en-US/docs/Web/API/Web_Serial_API).
 
+![The browser console before connecting, with the default buttons](media/console.png)
+
 ## Browser support
 
 Chrome, Edge and recent Firefox-based browsers support Web Serial. Safari does

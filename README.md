@@ -64,6 +64,8 @@ g 0          go back to step 0
 Or open [`tools/console.html`](tools/console.html) in Chrome or Edge for the
 button panel.
 
+![The browser console: command buttons on the right, not connected to a board](docs/media/console.png)
+
 ## How it is built
 
 The firmware is a thin layer over two libraries written for this arm:

@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 932" width="980" height="932" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-label="ESP32-WROOM-32 DevKit with the CNC Shield v3">
+<rect width="980" height="932" fill="#ffffff"/>
+<rect x="530" y="122" width="170" height="70" rx="8" fill="#f3f6fc" stroke="#b9c6de" stroke-width="1.5"/>
+<text x="688" y="162" font-size="24" text-anchor="end" font-weight="700" fill="#1d1d1b">X</text>
+<text id="X_STEP" x="170" y="147" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO25</text>
+<path d="M180 142H290M400 142H530" fill="none" stroke="#2f6fdb" stroke-width="2.5"/>
+<text x="540" y="147" font-size="13" text-anchor="start" font-weight="400" fill="#2f6fdb">STEP</text>
+<text id="X_DIR" x="170" y="177" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO26</text>
+<path d="M180 172H290M400 172H530" fill="none" stroke="#c2650f" stroke-width="2.5"/>
+<text x="540" y="177" font-size="13" text-anchor="start" font-weight="400" fill="#c2650f">DIR</text>
+<rect x="790" y="122" width="160" height="70" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="870.0" y="162" font-size="14" text-anchor="middle" font-weight="600" fill="#1d1d1b">Stepper motor X</text>
+<path d="M700 157H790" fill="none" stroke="#333333" stroke-width="2.5"/>
+<text x="750.0" y="150" font-size="11" text-anchor="middle" font-weight="400" fill="#6b6b66">4 wires</text>
+<rect x="530" y="206" width="170" height="70" rx="8" fill="#f3f6fc" stroke="#b9c6de" stroke-width="1.5"/>
+<text x="688" y="246" font-size="24" text-anchor="end" font-weight="700" fill="#1d1d1b">Y</text>
+<text id="Y_STEP" x="170" y="231" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO27</text>
+<path d="M180 226H290M400 226H530" fill="none" stroke="#2f6fdb" stroke-width="2.5"/>
+<text x="540" y="231" font-size="13" text-anchor="start" font-weight="400" fill="#2f6fdb">STEP</text>
+<text id="Y_DIR" x="170" y="261" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO33</text>
+<path d="M180 256H290M400 256H530" fill="none" stroke="#c2650f" stroke-width="2.5"/>
+<text x="540" y="261" font-size="13" text-anchor="start" font-weight="400" fill="#c2650f">DIR</text>
+<rect x="790" y="206" width="160" height="70" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="870.0" y="246" font-size="14" text-anchor="middle" font-weight="600" fill="#1d1d1b">Stepper motor Y</text>
+<path d="M700 241H790" fill="none" stroke="#333333" stroke-width="2.5"/>
+<text x="750.0" y="234" font-size="11" text-anchor="middle" font-weight="400" fill="#6b6b66">4 wires</text>
+<rect x="530" y="290" width="170" height="70" rx="8" fill="#f3f6fc" stroke="#b9c6de" stroke-width="1.5"/>
+<text x="688" y="330" font-size="24" text-anchor="end" font-weight="700" fill="#1d1d1b">Z</text>
+<text id="Z_STEP" x="170" y="315" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO32</text>
+<path d="M180 310H290M400 310H530" fill="none" stroke="#2f6fdb" stroke-width="2.5"/>
+<text x="540" y="315" font-size="13" text-anchor="start" font-weight="400" fill="#2f6fdb">STEP</text>
+<text id="Z_DIR" x="170" y="345" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO13</text>
+<path d="M180 340H290M400 340H530" fill="none" stroke="#c2650f" stroke-width="2.5"/>
+<text x="540" y="345" font-size="13" text-anchor="start" font-weight="400" fill="#c2650f">DIR</text>
+<rect x="790" y="290" width="160" height="70" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="870.0" y="330" font-size="14" text-anchor="middle" font-weight="600" fill="#1d1d1b">Stepper motor Z</text>
+<path d="M700 325H790" fill="none" stroke="#333333" stroke-width="2.5"/>
+<text x="750.0" y="318" font-size="11" text-anchor="middle" font-weight="400" fill="#6b6b66">4 wires</text>
+<rect x="530" y="374" width="170" height="70" rx="8" fill="#f3f6fc" stroke="#b9c6de" stroke-width="1.5"/>
+<text x="688" y="414" font-size="24" text-anchor="end" font-weight="700" fill="#1d1d1b">A</text>
+<text id="A_STEP" x="170" y="399" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO18</text>
+<path d="M180 394H290M400 394H530" fill="none" stroke="#2f6fdb" stroke-width="2.5"/>
+<text x="540" y="399" font-size="13" text-anchor="start" font-weight="400" fill="#2f6fdb">STEP</text>
+<text id="A_DIR" x="170" y="429" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO19</text>
+<path d="M180 424H290M400 424H530" fill="none" stroke="#c2650f" stroke-width="2.5"/>
+<text x="540" y="429" font-size="13" text-anchor="start" font-weight="400" fill="#c2650f">DIR</text>
+<rect x="790" y="374" width="160" height="70" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="870.0" y="414" font-size="14" text-anchor="middle" font-weight="600" fill="#1d1d1b">Stepper motor A</text>
+<path d="M700 409H790" fill="none" stroke="#333333" stroke-width="2.5"/>
+<text x="750.0" y="402" font-size="11" text-anchor="middle" font-weight="400" fill="#6b6b66">4 wires</text>
+<rect x="530" y="458" width="170" height="40" rx="8" fill="#f5f1fd" stroke="#c4b5ea" stroke-width="1.5"/>
+<text id="EN_PIN" x="170" y="483" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO4</text>
+<path d="M180 478H290M400 478H530" fill="none" stroke="#7a4fd0" stroke-width="2.5"/>
+<text x="540" y="483" font-size="13" text-anchor="start" font-weight="400" fill="#7a4fd0">EN, shared, active LOW</text>
+<rect x="520" y="100" width="190" height="412" rx="8" fill="none" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="615.0" y="90" font-size="15" text-anchor="middle" font-weight="700" fill="#1d1d1b">CNC Shield v3</text>
+<rect x="290" y="100" width="110" height="412" rx="8" fill="#fbf7ea" stroke="#cdb76a" stroke-width="1.5"/>
+<text x="345.0" y="296.0" font-size="14" text-anchor="middle" font-weight="700" fill="#1d1d1b">Level shifter</text>
+<text x="345.0" y="318.0" font-size="13" text-anchor="middle" font-weight="400" fill="#1d1d1b">3.3 V ↔ 5 V</text>
+<circle cx="460" cy="478" r="4.5" fill="#7a4fd0"/>
+<path d="M460 478V560" fill="none" stroke="#c23b2f" stroke-width="2.5"/>
+<rect x="453" y="512" width="14" height="30" fill="#ffffff" stroke="#c23b2f" stroke-width="2"/>
+<text x="476" y="532" font-size="12" text-anchor="start" font-weight="400" fill="#1d1d1b">pull-up</text>
+<text x="460" y="578" font-size="13" text-anchor="middle" font-weight="600" fill="#c23b2f">drivers' logic supply</text>
+<text x="170" y="617" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">3V3</text>
+<path d="M180 612H235V682" fill="none" stroke="#c23b2f" stroke-width="2.5"/>
+<rect x="228" y="632" width="14" height="30" fill="#ffffff" stroke="#c23b2f" stroke-width="2"/>
+<text x="251" y="652" font-size="12" text-anchor="start" font-weight="400" fill="#1d1d1b">10 kΩ pull-up</text>
+<circle cx="235" cy="682" r="4.5" fill="#2e8b47"/>
+<rect x="520" y="658" width="190" height="78" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text id="X_MAX_LIMIT" x="170" y="687" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO34</text>
+<path d="M180 682H520" fill="none" stroke="#2e8b47" stroke-width="2.5"/>
+<text x="532" y="687" font-size="13" text-anchor="start" font-weight="400" fill="#2e8b47">NC</text>
+<text x="170" y="717" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GND</text>
+<path d="M180 712H520" fill="none" stroke="#333333" stroke-width="2.5"/>
+<text x="532" y="717" font-size="13" text-anchor="start" font-weight="400" fill="#1d1d1b">COM</text>
+<text x="698" y="694" font-size="14" text-anchor="end" font-weight="700" fill="#1d1d1b">X limit switch</text>
+<text x="698" y="713" font-size="12" text-anchor="end" font-weight="400" fill="#6b6b66">normally closed</text>
+<rect x="520" y="768" width="190" height="108" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text id="GRIPPER_PIN" x="170" y="797" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GPIO21</text>
+<path d="M180 792H520" fill="none" stroke="#2e8b47" stroke-width="2.5"/>
+<text x="532" y="797" font-size="13" text-anchor="start" font-weight="400" fill="#2e8b47">signal</text>
+<text x="170" y="827" font-size="14" text-anchor="end" font-weight="600" fill="#1d1d1b">GND</text>
+<path d="M180 822H520M710 822H790" fill="none" stroke="#333333" stroke-width="2.5"/>
+<text x="532" y="827" font-size="13" text-anchor="start" font-weight="400" fill="#1d1d1b">GND</text>
+<path d="M710 852H790" fill="none" stroke="#c23b2f" stroke-width="2.5"/>
+<text x="698" y="857" font-size="13" text-anchor="end" font-weight="400" fill="#c23b2f">V+</text>
+<text x="698" y="797" font-size="14" text-anchor="end" font-weight="700" fill="#1d1d1b">Gripper servo</text>
+<text x="532" y="857" font-size="12" text-anchor="start" font-weight="400" fill="#6b6b66">optional</text>
+<text x="698" y="827" font-size="13" text-anchor="end" font-weight="400" fill="#1d1d1b">GND</text>
+<rect x="790" y="768" width="160" height="108" rx="8" fill="#ffffff" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="870.0" y="794" font-size="14" text-anchor="middle" font-weight="700" fill="#1d1d1b">Servo supply</text>
+<text x="802" y="827" font-size="13" text-anchor="start" font-weight="400" fill="#1d1d1b">GND</text>
+<text x="802" y="857" font-size="13" text-anchor="start" font-weight="400" fill="#c23b2f">5–6 V</text>
+<rect x="30" y="100" width="150" height="776" rx="8" fill="none" stroke="#8a8a84" stroke-width="1.5"/>
+<text x="105.0" y="90" font-size="15" text-anchor="middle" font-weight="700" fill="#1d1d1b">ESP32 DevKit</text>
+<text x="30" y="910" font-size="13" text-anchor="start" font-weight="400" fill="#6b6b66">Not shown: motor supply, board power, level shifter supply, and the common ground of the ESP32, shifter and shield.</text>
+<text x="30" y="40" font-size="20" text-anchor="start" font-weight="700" fill="#1d1d1b">ESP32-WROOM-32 DevKit with the CNC Shield v3</text>
+</svg>

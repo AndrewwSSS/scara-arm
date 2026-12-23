@@ -5,6 +5,8 @@ of the sketch is shared, so supporting a new board means adding a block there.
 
 ## Arduino Uno with the CNC Shield v3
 
+![Wiring diagram: Arduino Uno, CNC Shield v3, X limit switch and gripper servo](media/wiring-uno.svg)
+
 | Socket | STEP | DIR | Limit header | Notes |
 | --- | --- | --- | --- | --- |
 | X | D2 | D5 | D9 | hardwired by the shield |
@@ -20,6 +22,8 @@ of the sketch is shared, so supporting a new board means adding a block there.
 ## ESP32-WROOM-32 DevKit
 
 The ESP32 drives the same CNC Shield through a 3.3 V ↔ 5 V level shifter.
+
+![Wiring diagram: ESP32 DevKit, level shifter, CNC Shield v3, X limit switch and gripper servo](media/wiring-esp32.svg)
 
 | Socket | STEP | DIR | Limit |
 | --- | --- | --- | --- |
